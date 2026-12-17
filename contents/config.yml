@@ -8,6 +8,7 @@ languages:
     copyright-text: '&copy; Chentao Zhang 2025-2027. All Rights Reserved.'
     template-text: 'Based on template by <a href="https://github.com/senli1073" class="text-white-600 hover:text-white transition-colors">senli1073</a>'
     license-text: 'License'
+    publications-heading: Published
     nav-home: HOME
     nav-publications: PUBLICATIONS
     nav-awards: AWARDS
@@ -19,6 +20,7 @@ languages:
     copyright-text: '&copy; 张辰涛 2025-2027. 保留所有权利.'
     template-text: '基于 <a href="https://github.com/senli1073" class="text-white-600 hover:text-white transition-colors">senli1073</a> 的模板'
     license-text: '许可证'
+    publications-heading: 已发表论文
     nav-home: 首页
     nav-publications: 发表论文
     nav-awards: 获奖情况
@@ -30,7 +32,20 @@ languages:
     copyright-text: '&copy; 張辰涛 2025-2027. 全著作権所有.'
     template-text: '<a href="https://github.com/senli1073" class="text-white-600 hover:text-white transition-colors">senli1073</a> のテンプレートに基づく'
     license-text: 'ライセンス'
+    publications-heading: 発表済み論文
     nav-home: ホーム
     nav-publications: 論文
     nav-awards: 受賞
     nav-internship: インターンシップ
+  kr:
+    title: 장천타오의 홈페이지
+    top-section-bg-text: ""
+    home-subtitle: 장천타오
+    copyright-text: '&copy; 장천타오 2025-2027. 모든 권리 보유.'
+    template-text: '<a href="https://github.com/senli1073" class="text-white-600 hover:text-white transition-colors">senli1073</a>의 템플릿 기반'
+    license-text: '라이선스'
+    publications-heading: 발표 논문
+    nav-home: 홈
+    nav-publications: 논문
+    nav-awards: 수상
+    nav-internship: 인턴십

@@ -2,7 +2,9 @@
 
 const content_dir = 'contents/'
 const config_file = 'config.yml'
-const section_names = ['home', 'publications', 'awards', 'internship']
+const section_names = ['home', 'publications', 'internship', 'awards']
+// Sections whose markdown is shared across all languages
+const shared_sections = ['publications']
 let currentLanguage = 'en'
 let configData = null
 
@@ -10,7 +12,8 @@ let configData = null
 const langNames = {
     'en': 'English',
     'zh': '中文',
-    'jp': '日本語'
+    'jp': '日本語',
+    'kr': '한국어'
 };
 
 function loadLanguage(lang) {
@@ -91,7 +94,7 @@ function processInternshipLayout(lang) {
             const right = parts.slice(2).join(',');
             if (/^[a-zA-Z0-9\s\-(),]+$/.test(company) && /[a-zA-Z]/.test(company)) {
                 const segments = company.split('-').map(p => p.trim()).filter(p => p.length > 0);
-                segments[segments.length - 1] = '<strong>' + segments[segments.length - 1] + '</strong>';
+                segments[0] = '<strong>' + segments[0] + '</strong>';
                 company = segments.join(',<br>');
             } else {
                 const firstSep = company.search(/[-・]/);
@@ -108,10 +111,22 @@ function processInternshipLayout(lang) {
     });
 }
 
+function markdownPath(name, lang) {
+    return shared_sections.includes(name) ? `${name}.md` : `${lang}/${name}.md`;
+}
+
+function withSectionHeading(name, markdown, lang) {
+    if (!configData || !configData.languages || !configData.languages[lang]) {
+        return markdown;
+    }
+    const heading = configData.languages[lang][`${name}-heading`];
+    return heading ? `#### ${heading}\n\n${markdown}` : markdown;
+}
+
 function loadMarkdownFiles(lang) {
     marked.use({ mangle: false, headerIds: false });
     section_names.forEach((name, idx) => {
-        let mdFile = `${lang}/${name}.md`;
+        let mdFile = markdownPath(name, lang);
         // Add timestamp to avoid browser cache
         const timestamp = new Date().getTime();
         fetch(`${content_dir}${mdFile}?t=${timestamp}`)
@@ -122,7 +137,7 @@ function loadMarkdownFiles(lang) {
                 return response.text();
             })
             .then(markdown => {
-                const html = marked.parse(markdown);
+                const html = marked.parse(withSectionHeading(name, markdown, lang));
                 const element = document.getElementById(name + '-md');
                 if (element) {
                     element.innerHTML = html;
@@ -144,13 +159,13 @@ function loadMarkdownFiles(lang) {
                 // Fallback to English if current language fails
                 if (lang !== 'en') {
                     console.log(`Falling back to English for ${name}`);
-                    const enFile = `en/${name}.md`;
+                    const enFile = markdownPath(name, 'en');
                     // Add timestamp to avoid browser cache
                     const timestamp = new Date().getTime();
                     fetch(`${content_dir}${enFile}?t=${timestamp}`)
                         .then(response => response.text())
                         .then(markdown => {
-                            const html = marked.parse(markdown);
+                            const html = marked.parse(withSectionHeading(name, markdown, 'en'));
                             const element = document.getElementById(name + '-md');
                             if (element) {
                                 element.innerHTML = html;
@@ -214,6 +229,17 @@ window.addEventListener('DOMContentLoaded', event => {
                 const awardsSubtitle = document.getElementById('awards-subtitle');
                 if (awardsSubtitle) {
                     awardsSubtitle.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            }
+            // Handle CV link click to scroll to cv-subtitle
+            else if (responsiveNavItem.getAttribute('href') === '#cv') {
+                e.preventDefault();
+                const cvSubtitle = document.getElementById('cv-subtitle');
+                if (cvSubtitle) {
+                    cvSubtitle.scrollIntoView({
                         behavior: 'smooth',
                         block: 'start'
                     });
