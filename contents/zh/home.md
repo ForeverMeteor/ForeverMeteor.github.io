@@ -1,7 +1,7 @@
 [![ForeverMeteor](https://img.shields.io/badge/ForeverMeteor-github-blue?logo=github)](https://github.com/ForeverMeteor)  [![ChentaoZhang](https://img.shields.io/badge/ChentaoZhang-Google_Scholar-red?logo=googlescholar)](https://scholar.google.com.hk/citations?user=XGQUvAkAAAAJ&hl=zh-CN)
 
 我是厦门大学信息学院软件工程系2024级硕士研究生张辰涛，师从张志宏副教授。\
-现为[GenIRAG Group](https://github.com/GenIRAG)组员。本小组现有组长[刘启川](https://qcliu2001.github.io)、组员郑晨枫、组员胡雨璇、组员陈则睿、组员向天科、组员陈振涵、组员陈佳兴、组员魏雨佳。\
+现为[GenIRAG Group](https://github.com/GenIRAG)组员。本小组现有组长[刘启川](https://qcliu2001.github.io)、组员郑晨枫、组员胡雨璇、组员陈则睿、组员向天科、组员陈振涵、组员陈佳兴、组员魏雨佳。
 
 #### 联系方式
 zhangchentao@stu.xmu.edu.cn\

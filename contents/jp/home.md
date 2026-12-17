@@ -1,7 +1,7 @@
 [![ForeverMeteor](https://img.shields.io/badge/ForeverMeteor-github-blue?logo=github)](https://github.com/ForeverMeteor)  [![ChentaoZhang](https://img.shields.io/badge/ChentaoZhang-Google_Scholar-red?logo=googlescholar)](https://scholar.google.com.hk/citations?user=XGQUvAkAAAAJ&hl=zh-CN)
 
 私は、厦門大学情報学院ソフトウェア工学科の2024年入学の修士課程学生、張辰涛です。張志宏准教授の指導を受けています。\
-現在、[GenIRAG Group](https://github.com/GenIRAG)のメンバーです。本グループには、リーダーの[劉啓川](https://qcliu2001.github.io)、メンバーの鄭晨楓、メンバーの胡雨璇、メンバーの陳則睿、メンバーの向天科、メンバーの陳振涵、メンバーの陳佳興、メンバーの魏雨佳が所属しています。\
+現在、[GenIRAG Group](https://github.com/GenIRAG)のメンバーです。本グループには、リーダーの[劉啓川](https://qcliu2001.github.io)、メンバーの鄭晨楓、メンバーの胡雨璇、メンバーの陳則睿、メンバーの向天科、メンバーの陳振涵、メンバーの陳佳興、メンバーの魏雨佳が所属しています。
 
 #### 連絡先
 zhangchentao@stu.xmu.edu.cn\
