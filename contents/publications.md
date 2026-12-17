@@ -1,4 +1,4 @@
-- Q. Liu†, C. Zheng, <strong>C. Zhang</strong>, T. Xiang, Y. Hu, Q. Zhang, and Z. Zhang*. Guess First, Correct the Rest: Graph Speculative Retrieval for Multi-hop Reasoning. <strong>International Conference on Learning Representations (ICLR2027, CCF-A)</strong>. [[Paper]]() [[Code]]()
+- Q. Liu, C. Zheng, <strong>C. Zhang</strong>, T. Xiang, Y. Hu, Q. Zhang, and Z. Zhang*. Guess First, Correct the Rest: Graph Speculative Retrieval for Multi-hop Reasoning. <strong>International Conference on Learning Representations (ICLR2027, CCF-A)</strong>. [[Paper]]() [[Code]]()
 
 - Q. Liu†, Q. Zhang†, Y. Hu, C. Zheng, Z. Chen, <strong>C. Zhang</strong>, and Z. Zhang*. From Retrieval to Translation: Translating Query into Graph-level Clues for Retrieval-Augmented Generation. <strong>Proceedings of the 43rd International Conference on Machine Learning (ICML2026, CCF-A)</strong>. [[Paper]](https://openreview.net/forum?id=AS14E8aMmL&noteId=OYz9zbdfIm) [[Code]](https://github.com/GenIRAG/KG-Translator)
 
